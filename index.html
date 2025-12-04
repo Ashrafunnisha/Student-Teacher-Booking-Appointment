@@ -1,0 +1,84 @@
+<!DOCTYPE html>
+<html lang="en">
+
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Student-Teacher Booking System</title>
+    <link rel="stylesheet" href="css/style.css">
+    <link href="https://fonts.googleapis.com/css2?family=Inter:wght@400;500;600;700;800&display=swap" rel="stylesheet">
+</head>
+
+<body>
+    <nav class="navbar">
+        <div class="container nav-content">
+            <a href="#" class="logo">EduBook</a>
+        </div>
+    </nav>
+
+    <div class="container auth-container">
+        <div class="card auth-box">
+            <div class="auth-tabs">
+                <div class="auth-tab active" id="login-tab">Login</div>
+                <div class="auth-tab" id="register-tab">Register</div>
+            </div>
+
+            <!-- Login Form -->
+            <form id="login-form">
+                <div class="form-group">
+                    <label>Email</label>
+                    <input type="email" id="login-email" required placeholder="Enter your email">
+                </div>
+                <div class="form-group">
+                    <label>Password</label>
+                    <input type="password" id="login-password" required placeholder="Enter your password">
+                </div>
+                <button type="submit" class="btn-primary" style="width: 100%">Login</button>
+            </form>
+
+            <!-- Register Form -->
+            <form id="register-form" class="hidden">
+                <div class="form-group">
+                    <label>Full Name</label>
+                    <input type="text" id="reg-name" required placeholder="John Doe">
+                </div>
+                <div class="form-group">
+                    <label>Email</label>
+                    <input type="email" id="reg-email" required placeholder="john@example.com">
+                </div>
+                <div class="form-group">
+                    <label>Password</label>
+                    <input type="password" id="reg-password" required placeholder="Create a password">
+                </div>
+                <div class="form-group">
+                    <label>Role</label>
+                    <select id="reg-role" required>
+                        <option value="student">Student</option>
+                        <option value="teacher">Teacher</option>
+                        <option value="admin">Admin</option>
+                    </select>
+                </div>
+                <button type="submit" class="btn-primary" style="width: 100%">Register</button>
+            </form>
+        </div>
+    </div>
+
+    <script>
+        if (window.location.protocol === 'file:') {
+            alert("⚠️ CRITICAL ERROR ⚠️\n\nYou are opening the file directly which breaks the application.\n\nYou MUST run 'start_server.bat' and use http://localhost:8000");
+            document.body.innerHTML = `
+                <div style="display:flex; justify-content:center; align-items:center; height:100vh; background:#0f172a; color:white; font-family:sans-serif; text-align:center;">
+                    <div>
+                        <h1 style="color:#ef4444; margin-bottom:20px;">⚠️ Application Not Running Correctly</h1>
+                        <p>You have opened <code>index.html</code> directly.</p>
+                        <p>Please close this window, run <strong>start_server.bat</strong>, and wait for the browser to open automatically.</p>
+                    </div>
+                </div>
+            `;
+            throw new Error("Stopped execution due to file protocol");
+        }
+    </script>
+    <script type="module" src="js/auth.js"></script>
+</body>
+
+</html>

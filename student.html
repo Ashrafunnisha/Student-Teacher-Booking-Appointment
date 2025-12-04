@@ -1,0 +1,91 @@
+<!DOCTYPE html>
+<html lang="en">
+
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Student Dashboard - EduBook</title>
+    <link rel="stylesheet" href="css/style.css">
+    <link href="https://fonts.googleapis.com/css2?family=Inter:wght@400;500;600;700;800&display=swap" rel="stylesheet">
+</head>
+
+<body>
+    <nav class="navbar">
+        <div class="container nav-content">
+            <a href="#" class="logo">EduBook Student</a>
+            <div class="nav-links">
+                <a href="#" id="logout-btn">Logout</a>
+            </div>
+        </div>
+    </nav>
+
+    <div class="container">
+        <div class="card">
+            <h2>Search Teachers</h2>
+            <div class="form-group">
+                <input type="text" id="search-input" placeholder="Search by name or department...">
+            </div>
+            <div id="teachers-results">
+                <!-- Results -->
+            </div>
+        </div>
+
+        <div class="card">
+            <h2>My Appointments</h2>
+            <div id="my-appointments">
+                <p>Loading...</p>
+            </div>
+        </div>
+    </div>
+
+    <!-- Booking Modal -->
+    <div id="booking-modal" class="modal hidden"
+        style="position: fixed; top: 0; left: 0; width: 100%; height: 100%; background: rgba(0,0,0,0.5); display: flex; justify-content: center; align-items: center; z-index: 1000;">
+        <div class="card" style="width: 400px; max-width: 90%;">
+            <h3>Book Appointment</h3>
+            <form id="booking-form">
+                <input type="hidden" id="book-teacher-id">
+                <input type="hidden" id="book-teacher-name">
+                <div class="form-group">
+                    <label>Date</label>
+                    <input type="date" id="book-date" required>
+                </div>
+                <div class="form-group">
+                    <label>Time</label>
+                    <input type="time" id="book-time" required>
+                </div>
+                <div class="form-group">
+                    <label>Purpose</label>
+                    <textarea id="book-purpose" required></textarea>
+                </div>
+                <div class="flex gap-2">
+                    <button type="submit" class="btn-primary">Book</button>
+                    <button type="button" class="btn-secondary" onclick="closeModal()">Cancel</button>
+                </div>
+            </form>
+        </div>
+    </div>
+
+    <!-- Message Modal -->
+    <div id="message-modal" class="modal hidden"
+        style="position: fixed; top: 0; left: 0; width: 100%; height: 100%; background: rgba(0,0,0,0.5); display: flex; justify-content: center; align-items: center; z-index: 1000;">
+        <div class="card" style="width: 400px; max-width: 90%;">
+            <h3>Send Message</h3>
+            <form id="message-form">
+                <input type="hidden" id="msg-teacher-id">
+                <div class="form-group">
+                    <label>Message</label>
+                    <textarea id="msg-content" required></textarea>
+                </div>
+                <div class="flex gap-2">
+                    <button type="submit" class="btn-primary">Send</button>
+                    <button type="button" class="btn-secondary" onclick="closeMsgModal()">Cancel</button>
+                </div>
+            </form>
+        </div>
+    </div>
+
+    <script type="module" src="js/student.js"></script>
+</body>
+
+</html>
