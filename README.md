@@ -78,3 +78,9 @@ A modern, web-based application to facilitate appointment scheduling between stu
 
 ## 📄 License
 This project is open-source and available for educational purposes.
+
+
+<img width="929" height="421" alt="image" src="https://github.com/user-attachments/assets/b637f8d7-877a-4297-8cb9-b6e0cd4d34cb" />
+
+<img width="940" height="448" alt="image" src="https://github.com/user-attachments/assets/32d73ae3-84e4-47d8-8915-c87b5886f061" />
+
